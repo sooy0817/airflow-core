@@ -1,0 +1,24 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# airflow
+logs/
+airflow_logs/
+config/airflow.cfg
+
+# docker/compose
+postgres-db-volume/
+sources/
+*.pid
+
+# secrets
+.env
+*.key
+*.pem
+
+# editors
+.vscode/
+.idea/
